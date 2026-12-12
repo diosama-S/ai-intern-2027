@@ -17,3 +17,12 @@ AI 实习准备（2026-12 起）的代码与记录。
     python3 -m http.server 8000 --bind 0.0.0.0
 
 浏览器打开 http://服务器IP:8000
+
+## 在服务器上跑
+
+    git clone git@github.com:diosama-S/ai-intern-2027.git
+    cd ai-intern-2027
+    ./run.sh          # 后台启动，日志在 server.log
+    tail -f server.log
+
+停止：`kill $(cat server.pid)`
